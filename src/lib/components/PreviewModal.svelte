@@ -97,6 +97,9 @@
 		gap: 0.6rem;
 		min-width: 0;
 	}
+	.title > div {
+		min-width: 0;
+	}
 	.title img {
 		width: 26px;
 		height: 26px;
@@ -146,6 +149,7 @@
 		background: var(--bg-elev);
 	}
 	iframe {
+		display: block;
 		width: 100%;
 		height: 100%;
 		border: 0;

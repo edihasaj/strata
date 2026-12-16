@@ -28,7 +28,7 @@ things a homelab actually wants day to day:
 - 👁️ **Live preview** — click the eye on any card to load the real app in an in-page modal. No tab-juggling.
 - 🖼️ **Inline live previews** — opt a service into `livePreview` and its card becomes a live, scaled-down window into the app (lazy-loaded as it scrolls into view).
 - 🔍 **Instant search** — press `/` and filter by name, subtitle, or tag.
-- 📱 **Mobile-first** — a responsive grid that actually works on a phone.
+- 📱 **Mobile-first** — the grid adapts to the window, search gets its own row on narrow screens, and the masthead scrolls with the page in short landscape windows.
 - 🎨 **Distinctive by default** — committed palette, real typography (Space Grotesk + Inter), depth, and motion. Accent colors are yours to set.
 - 🌗 **Light / dark / auto** — remembered per device.
 - ♻️ **Homer-compatible** — an existing Homer `config.yml` drops in with minimal edits.

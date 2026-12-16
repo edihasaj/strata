@@ -414,15 +414,28 @@
 		.masthead {
 			gap: 0.7rem;
 		}
+		/* Search takes a full row; the status pill and theme button share the row below. */
 		.controls {
 			width: 100%;
+			display: grid;
+			grid-template-columns: 1fr auto;
+		}
+		.controls .status-pill {
+			justify-self: start;
 		}
 		.search {
-			flex: 1;
+			grid-column: 1 / -1;
 			min-width: 0;
 		}
 		.grid {
 			grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+		}
+	}
+
+	/* Short landscape screens: a sticky masthead would hide much of the content. */
+	@media (max-height: 450px) {
+		.masthead {
+			position: relative;
 		}
 	}
 </style>
