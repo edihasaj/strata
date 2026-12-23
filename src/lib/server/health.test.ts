@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createServer, type Server } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { after, before, test } from 'node:test';
-import type { DashboardConfig } from '$lib/config';
+import type { DashboardConfig } from '#lib/config';
 import { probe, probeTargets } from './health.ts';
 import { resolveProbeAuth } from './probe-auth.ts';
 

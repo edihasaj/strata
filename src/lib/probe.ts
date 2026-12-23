@@ -1,4 +1,4 @@
-import type { Probe } from '$lib/server/health';
+import type { Probe } from '#lib/server/health';
 
 /** Short human label for a down probe: the HTTP code, or why no response came back. */
 export function downLabel(p: Pick<Probe, 'reason' | 'code'>): string {

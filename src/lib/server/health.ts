@@ -1,4 +1,4 @@
-import type { DashboardConfig } from '$lib/config';
+import type { DashboardConfig } from '#lib/config';
 
 export type Status = 'up' | 'down';
 

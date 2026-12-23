@@ -1,4 +1,4 @@
-import type { Probe } from '$lib/server/health';
+import type { Probe } from '#lib/server/health';
 
 interface HealthResponse {
 	checkedAt: number;

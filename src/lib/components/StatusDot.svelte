@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Probe } from '$lib/server/health';
-	import { downLabel } from '$lib/probe';
+	import type { Probe } from '#lib/server/health';
+	import { downLabel } from '#lib/probe';
 
 	let { probe, loading = false }: { probe?: Probe; loading?: boolean } = $props();
 

@@ -1,8 +1,8 @@
 import { json } from '@sveltejs/kit';
 import { env } from '$env/dynamic/private';
-import { loadConfig } from '$lib/config';
-import { probe, probeTargets, type Probe } from '$lib/server/health';
-import { resolveProbeAuth } from '$lib/server/probe-auth';
+import { loadConfig } from '#lib/config';
+import { probe, probeTargets, type Probe } from '#lib/server/health';
+import { resolveProbeAuth } from '#lib/server/probe-auth';
 import type { RequestHandler } from './$types';
 
 /**

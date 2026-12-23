@@ -1,4 +1,4 @@
-import { loadConfig } from '$lib/config';
+import { loadConfig } from '#lib/config';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async () => {

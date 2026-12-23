@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { ServiceItem } from '$lib/config';
-	import type { Probe } from '$lib/server/health';
-	import { downLabel } from '$lib/probe';
+	import type { ServiceItem } from '#lib/config';
+	import type { Probe } from '#lib/server/health';
+	import { downLabel } from '#lib/probe';
 	import StatusDot from './StatusDot.svelte';
 
 	let {

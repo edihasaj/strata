@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ServiceItem } from '$lib/config';
+	import type { ServiceItem } from '#lib/config';
 
 	let { item, onclose }: { item: ServiceItem; onclose: () => void } = $props();
 

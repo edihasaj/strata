@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import type { ServiceItem } from '$lib/config';
-	import { HealthMonitor } from '$lib/health.svelte';
-	import ServiceCard from '$lib/components/ServiceCard.svelte';
-	import PreviewModal from '$lib/components/PreviewModal.svelte';
+	import type { ServiceItem } from '#lib/config';
+	import { HealthMonitor } from '#lib/health.svelte';
+	import ServiceCard from '#lib/components/ServiceCard.svelte';
+	import PreviewModal from '#lib/components/PreviewModal.svelte';
 
 	let { data } = $props();
 	const cfg = $derived(data.config);
