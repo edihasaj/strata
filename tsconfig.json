@@ -12,9 +12,6 @@
 		}
 	},
 	"include": [
-		".svelte-kit/ambient.d.ts",
-		".svelte-kit/non-ambient.d.ts",
-		".svelte-kit/env.d.ts",
 		"src/**/*.ts",
 		"src/**/*.svelte",
 		"vite.config.ts"

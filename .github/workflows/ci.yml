@@ -30,10 +30,11 @@ jobs:
       - run: pnpm check
       - run: pnpm test
       - run: pnpm build
-      - name: Start the built server and load a page
+      - name: Start the built server with its own config and load a page
         run: |
-          PORT=4173 HOST=127.0.0.1 node build &
+          printf 'title: CI smoke page\ngroups: []\n' > "$RUNNER_TEMP/strata.yml"
+          CONFIG_PATH="$RUNNER_TEMP/strata.yml" PORT=4173 HOST=127.0.0.1 node build &
           server=$!
           trap 'kill "$server"' EXIT
           curl --fail --silent --show-error --retry 10 --retry-delay 1 --retry-connrefused \
-            --output /dev/null http://127.0.0.1:4173/
+            http://127.0.0.1:4173/ | grep -q 'CI smoke page'

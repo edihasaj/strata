@@ -1,5 +1,9 @@
 import { json } from '@sveltejs/kit';
-import { env } from '$env/dynamic/private';
+import {
+	STRATA_CF_ACCESS_CLIENT_ID,
+	STRATA_CF_ACCESS_CLIENT_SECRET,
+	STRATA_CF_ACCESS_ORIGINS
+} from '$app/env/private';
 import { loadConfig } from '#lib/config';
 import { probe, probeTargets, type Probe } from '#lib/server/health';
 import { resolveProbeAuth } from '#lib/server/probe-auth';
@@ -13,9 +17,9 @@ export const GET: RequestHandler = async () => {
 	const cfg = await loadConfig();
 	const targets = probeTargets(cfg);
 	const auth = resolveProbeAuth({
-		clientId: env.STRATA_CF_ACCESS_CLIENT_ID,
-		clientSecret: env.STRATA_CF_ACCESS_CLIENT_SECRET,
-		origins: env.STRATA_CF_ACCESS_ORIGINS
+		clientId: STRATA_CF_ACCESS_CLIENT_ID,
+		clientSecret: STRATA_CF_ACCESS_CLIENT_SECRET,
+		origins: STRATA_CF_ACCESS_ORIGINS
 	});
 
 	const entries = await Promise.all(

@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { env } from '$env/dynamic/private';
+import { CONFIG_PATH } from '$app/env/private';
 import { parse } from 'yaml';
 
 export interface ServiceItem {
@@ -51,7 +51,7 @@ const DEFAULTS = {
 
 /** Resolve the config path (env override → sensible default). */
 export function configPath(): string {
-	return env.CONFIG_PATH || 'config/config.yml';
+	return CONFIG_PATH || 'config/config.yml';
 }
 
 /**
