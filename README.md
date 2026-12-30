@@ -18,6 +18,16 @@ responding, and lets you peek inside any app without leaving the page.
 
 </div>
 
+## Set up with your AI agent
+
+Paste this into your AI agent and let it do the setup:
+
+```text
+Set me up on Strata: https://raw.githubusercontent.com/edihasaj/strata/main/agent-ready.md
+```
+
+Or open the [agent-ready guide](https://raw.githubusercontent.com/edihasaj/strata/main/agent-ready.md) directly.
+
 ## Why
 
 [Homer](https://github.com/bastienwirtz/homer) is great, but static. Strata keeps
